@@ -1,0 +1,40 @@
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #c0c0c0;
+    padding: 10px 15px;
+    border: 3px solid;
+    border-color: #808080 #fff #fff #808080;
+    margin-bottom: 10px;
+    font-family: 'Digital', monospace;
+}
+
+.counter {
+    background: black;
+    color: red;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 1.2em;
+    font-weight: bold;
+    min-width: 60px;
+    text-align: center;
+}
+
+.restart-button {
+    background: #c0c0c0;
+    border: 3px solid;
+    border-color: #fff #808080 #808080 #fff;
+    font-size: 1.5em;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.restart-button:active {
+    border-color: #808080;
+}

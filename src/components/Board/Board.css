@@ -1,0 +1,12 @@
+.board {
+    display: inline-block;
+    border: 3px solid #333;
+    border-radius: 5px;
+    background: #c0c0c0;
+    padding: 5px;
+    box-shadow: inset 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.board-row {
+    display: flex;
+}
